@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap');
+
+:root {
+  --crust: #2C1A0E;
+  --sauce: #C0392B;
+  --cheese: #F4A621;
+  --basil: #27AE60;
+  --smoke: #F9F3EC;
+  --ash: #4A3728;
+  --cream: #FDF6EE;
+  --star-gold: #F4A621;
+  --shadow: rgba(44,26,14,0.15);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--cream);
+  color: var(--crust);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+#root { min-height: 100vh; }
